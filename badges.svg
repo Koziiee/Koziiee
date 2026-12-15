@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 288 68" width="288" height="68" role="img" aria-label="405 99 404 403">
+  <defs>
+    <filter id="pinShadow" x="-25%" y="-25%" width="150%" height="165%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3.2" flood-color="#000000" flood-opacity="0.48"/>
+    </filter>
+  </defs>
+
+  <!-- 405 (Gon) -->
+  <g transform="translate(39, 32) scale(0.68)" filter="url(#pinShadow)">
+    <circle cx="0" cy="0" r="33" fill="#F0EDE6" stroke="#CFCBC0" stroke-width="2.2"/>
+    <circle cx="0" cy="0" r="30.2" fill="none" stroke="#FFFFFF" stroke-opacity="0.78" stroke-width="1"/>
+    <g fill="none" stroke="#17161B" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M -11 -11 L -20 3.5 L -8.5 3.5 M -11 -11 L -11 11"/>
+      <ellipse cx="0.2" cy="0" rx="5.8" ry="11"/>
+      <path d="M 19.5 -11 L 11.2 -11 L 10.6 -1.5 C 12.2 -3.6 19.8 -3.5 19.8 4.2 C 19.8 10.2 13.2 12 9.8 8.5"/>
+    </g>
+  </g>
+
+  <!-- 99 (Killua) -->
+  <g transform="translate(109, 32) scale(0.68)" filter="url(#pinShadow)">
+    <circle cx="0" cy="0" r="33" fill="#F0EDE6" stroke="#CFCBC0" stroke-width="2.2"/>
+    <circle cx="0" cy="0" r="30.2" fill="none" stroke="#FFFFFF" stroke-opacity="0.78" stroke-width="1"/>
+    <g fill="none" stroke="#17161B" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="-8.5" cy="-4.5" r="5.6"/>
+      <path d="M -2.9 -4.5 L -2.9 4.5 C -2.9 10.5 -9.5 12.2 -13.2 8.8"/>
+      <circle cx="8.5" cy="-4.5" r="5.6"/>
+      <path d="M 14.1 -4.5 L 14.1 4.5 C 14.1 10.5 7.5 12.2 3.8 8.8"/>
+    </g>
+  </g>
+
+  <!-- 404 (Kurapika) -->
+  <g transform="translate(179, 32) scale(0.68)" filter="url(#pinShadow)">
+    <circle cx="0" cy="0" r="33" fill="#F0EDE6" stroke="#CFCBC0" stroke-width="2.2"/>
+    <circle cx="0" cy="0" r="30.2" fill="none" stroke="#FFFFFF" stroke-opacity="0.78" stroke-width="1"/>
+    <g fill="none" stroke="#17161B" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M -11 -11 L -20 3.5 L -8.5 3.5 M -11 -11 L -11 11"/>
+      <ellipse cx="0.2" cy="0" rx="5.8" ry="11"/>
+      <path d="M 18.2 -11 L 9.2 3.5 L 20.5 3.5 M 18.2 -11 L 18.2 11"/>
+    </g>
+  </g>
+
+  <!-- 403 (Leorio) -->
+  <g transform="translate(249, 32) scale(0.68)" filter="url(#pinShadow)">
+    <circle cx="0" cy="0" r="33" fill="#F0EDE6" stroke="#CFCBC0" stroke-width="2.2"/>
+    <circle cx="0" cy="0" r="30.2" fill="none" stroke="#FFFFFF" stroke-opacity="0.78" stroke-width="1"/>
+    <g fill="none" stroke="#17161B" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M -11 -11 L -20 3.5 L -8.5 3.5 M -11 -11 L -11 11"/>
+      <ellipse cx="0.2" cy="0" rx="5.8" ry="11"/>
+      <path d="M 10.6 -8.5 C 12.2 -12 19.2 -11.5 19.2 -5.8 C 19.2 -1.5 15.2 -0.2 12.6 -0.2 C 15.6 -0.2 19.6 1.2 19.6 6 C 19.6 11.5 12.2 12.2 10.2 8.5"/>
+    </g>
+  </g>
+</svg>
